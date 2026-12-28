@@ -1,46 +1,171 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>the wakpages</title>
-  </head>
-  <body>
-    <header>
-      <h1>the wakpages</h1>
-      <nav class="navbar">
-        <fieldset>
-          <legend>external links</legend>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>the wakpages</title>
+    </head>
+    <body>
+        <header>
+            <h1>the wakpages</h1>
+        </header>
 
-          <button type="button">
-            <a href="https://github.com/wak6817/">github</a>
-          </button>
+        <hr />
+        <main>
+            <div id="c-programming">
+                <h1>c programming</h1>
+                <div id="rust-feelings">
+                    <h2>my rust feelings</h2>
 
-          <button type="button">
-            <a href="https://reddit.com/user/wak6817-2/">reddit</a>
-          </button>
-        </fieldset>
+                    <h3>what i don't like</h3>
 
-        <fieldset>
-          <legend>internal links</legend>
+                    <ol>
+                        <li>too much abstraction</li>
+                        <li>overcomplicated syntax</li>
+                        <li>unnecessary complexity</li>
+                    </ol>
+                </div>
 
-          <button type="button">
-            <a href="pages/c-dev.html">c dev</a>
-          </button>
+                <div id="style">
+                    <h2>coding style</h2>
 
-          <button type="button">
-            <a href="pages/music.html">music</a>
-          </button>
-        </fieldset>
-      </nav>
-    </header>
+                    <pre>
+  i follow <b>very strict</b> rules when it comes to styling my c code,
+  in this section i'll explain my rules.
+          </pre>
 
-    <hr />
-    <main></main>
+                    <fieldset>
+                        <legend>my <i>.clang-format</i></legend>
 
-    <hr />
-    <footer>
-      <p>by wak6817 (duh)</p>
-    </footer>
-  </body>
+                        <pre>
+              <code>
+  BasedOnStyle: LLVM
+
+  IndentWidth: 4
+  TabWidth: 4
+  UseTab: Never
+
+  BreakBeforeBraces: Allman
+
+  AllowShortFunctionsOnASingleLine: None
+  AllowShortIfStatementsOnASingleLine: Never
+  AllowShortLoopsOnASingleLine: false
+
+  ColumnLimit: 100
+              </code>
+            </pre>
+                    </fieldset>
+
+                    <p class="info">
+                        i try to use the file but not sure if <i>nvchad</i> uses
+                        it correctly...
+                    </p>
+
+                    <h3>explaining my <i>.clang-format</i></h3>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>option</th>
+                                <th>value</th>
+                                <th>description</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><code>BasedOnStyle</code></td>
+                                <td><code>LLVM</code></td>
+                                <td>uses llvm as the base formatting style</td>
+                            </tr>
+                            <tr>
+                                <td><code>IndentWidth</code></td>
+                                <td><code>4</code></td>
+                                <td>sets indentation to four spaces</td>
+                            </tr>
+                            <tr>
+                                <td><code>TabWidth</code></td>
+                                <td><code>4</code></td>
+                                <td>sets tab width to four columns</td>
+                            </tr>
+                            <tr>
+                                <td><code>UseTab</code></td>
+                                <td><code>Never</code></td>
+                                <td>
+                                    always uses spaces instead of tab characters
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><code>BreakBeforeBraces</code></td>
+                                <td><code>Allman</code></td>
+                                <td>places opening braces on a new line</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <code
+                                        >AllowShortFunctionsOnASingleLine</code
+                                    >
+                                </td>
+                                <td><code>None</code></td>
+                                <td>
+                                    prevents functions from being placed on a
+                                    single line
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <code
+                                        >AllowShortIfStatementsOnASingleLine</code
+                                    >
+                                </td>
+                                <td><code>Never</code></td>
+                                <td>
+                                    prevents short if statements from being
+                                    placed on a single line
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <code>AllowShortLoopsOnASingleLine</code>
+                                </td>
+                                <td><code>false</code></td>
+                                <td>
+                                    prevents short loops from being placed on a
+                                    single line
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><code>ColumnLimit</code></td>
+                                <td><code>100</code></td>
+                                <td>limits lines to 100 columns</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <p>
+                        i feel like the <i>.clang-format</i> works for me, i
+                        know it's not the best; but it works!
+                    </p>
+                </div>
+            </div>
+
+            <div id="music">
+                <h1>music</h1>
+                <div id="beepbox">
+                    <h2>beepbox music</h2>
+
+                    <p>here are my own beepbox songs</p>
+                    <a href="music/song1.wav" download>download song 1</a>
+                    <a href="music/song2.wav" download>download song 2</a>
+                    <a href="music/song3.wav" download>download song 3</a>
+                    <a href="music/song4.wav" download>download song 4</a>
+                    <a href="music/song5.wav" download>download song 5</a>
+                </div>
+            </div>
+        </main>
+
+        <hr />
+        <footer>
+            <p>by wak6817 (duh)</p>
+        </footer>
+    </body>
 </html>
